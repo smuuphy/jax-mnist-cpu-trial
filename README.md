@@ -6,6 +6,8 @@ A small, reproducible learning artifact based on the JAX Authors' neural-network
 
 [JAX_MNIST_CPU_trial.ipynb](JAX_MNIST_CPU_trial.ipynb) contains the tutorial code and the saved outputs from an eight-epoch run. The trained weights were not saved.
 
+The tutorial configuration uses a fully connected 784-512-512-10 network, step size 0.01, batch size 128, eight epochs, and a JAX initialization key of 0. These settings describe the saved tutorial run, not a tuned experiment.
+
 ## Observed run
 
 On December 23, 2026, the notebook was run in a hosted Google Colab CPU runtime with Python 3.12.3. No GPU was used. The final printed training accuracy was 0.9733 and test accuracy was 0.9662. These are MNIST tutorial metrics from one run; the test set is evaluated each epoch, so this is not independent real-world validation.
