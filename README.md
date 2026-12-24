@@ -10,6 +10,9 @@ The tutorial configuration uses a fully connected 784-512-512-10 network, step s
 
 [BENCHMARK_PLAN.md](BENCHMARK_PLAN.md) describes a proposed CPU–AMD GPU comparison. It is a plan, not a completed GPU test.
 
+[RUN_REPORT.md](RUN_REPORT.md) transcribes the saved CPU run's epoch metrics and explains their limits.
+
+
 ## Observed run
 
 On December 23, 2026, the notebook was run in a hosted Google Colab CPU runtime with Python 3.12.3. No GPU was used. The final printed training accuracy was 0.9733 and test accuracy was 0.9662. These are MNIST tutorial metrics from one run; the test set is evaluated each epoch, so this is not independent real-world validation.
